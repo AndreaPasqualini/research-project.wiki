@@ -71,3 +71,11 @@ Section 6 introduces the concept of semantic versioning though the use of git's 
 Section 7 explains the use of online repository platforms such as GitHub.
 Finally, Section 8 briefly introduces some tools I use, as well as some references on how to set up
 While it refers to GitHub extensively, its contents are easily ported to other choices such as GitLab.
+
+
+## License
+
+[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
+
+The content in this wiki is licensed under the [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+You can adapt or redistribute the text, even for commercial purposes, so long as you provide attribution.
