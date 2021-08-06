@@ -1,1 +1,73 @@
-This wiki is a work in progress!
+Welcome to the wiki for my research repository template!
+
+> :warning: This wiki is a work in progress! :warning:
+
+This repository contains the basic skeleton I use for my research projects.
+In an effort to contribute something other than papers, I share both the source code and basic folder structure, as well as some more verbose, informative material (i.e., this wiki).
+The intention is to introduce fellow researchers in Economics and Finance to a standardized, disciplined and opinionated workflow.
+
+
+## Executive Summary
+
+- I propose a research workflow for economists.
+- The workflow is composed of four main complementary parts: a folder structure, an automated build system, a Version Control System (VSC) and semantic versioning guidelines.
+- Auxiliary parts include: Wikis, Issues and Pages.
+- I explain why you want to adopt this workflow.
+- This is not teaching material. It is a full-fledged contribution to research.
+
+
+## Introduction
+
+I propose a workflow for research that follows conventions followed by Open Source communities.
+The workflow is informed by four main elements.
+First, files are organized in a disciplined _folder structure,_ whereby the contents of certain folders are supposed to be modified by users, while other contents are populated and modified exclusively by the programs written.
+This enables an organized workspace where research authors (and their assitants) can easily find and track files.
+Second, the workflow employs an _automated build system,_ whereby one executable file allows to run all the necessary code to replicate a paper.
+The build system of choice is GNU Make, which works with any program that has a command-line interface (CLI).
+From downloading data to typesetting the paper in LaTeX, a build system.
+Third, changes to each file are versioned using a _Version Control System (VCS)._
+The I chose VCS is git.
+File versioning is useful because it describes changes and their motivation in convenient bite-sized chunks.
+Writing and reading messages associated to each change should provide context and explain why those changes were committed.
+Finally, the whole project follows _semantic versioning,_ whereby certain points in time are flagged with a version number.
+Differently from file versioning, semantic versioning applies to the entire project and allows for tracking significant changes, such as different versions of the paper and its underlying code and data.
+
+The workflow I propose may use an online platform.
+In this case this is obviously GitHub, although other options are available such as GitLab and BitBucket.
+Using such platforms unlocks auxiliary elements for the workflow.
+_Wikis_ (such as this one) allow for verbose documentation of a research project, which is useful in the development phase of research ideas.
+They may also contain specific instructions that cannot be written in code, such as the download procedure for proprietary data.
+_Issues_ are useful development tracking devices, which allow for documenting problems, questions and, obviously issues.
+Issues can be opened, commented and closed, allowing researchers to easily track (and quantify) the work they do.
+Issues can be thought of as to-do lists that can be commented by collaborators.
+Finally, _Pages_ enable web rendering of information related to research project, which can either result in a single page on an author's website or in a full-fledged standalone website.
+
+
+### Related work
+
+This repository, and this wiki, is not the first treatment of standardized research workflows.
+Other authors in Economics and Finance have already proposed or discussed some essential elements.
+For example, Micheal Stepner [has discussed](https://github.com/michaelstepner/healthinequality-code/tree/main/code) the use of conventions in file management, code writing and folder structures, as well as proposed a basic build system implemented in Stata.
+Perhaps closest to my work is Jesus Fernandez-Villaverde, who has written educational material about the use of [git](https://www.sas.upenn.edu/~jesusfv/Chapter_HPC_5_Git.pdf) and of [GNU Make](https://www.sas.upenn.edu/~jesusfv/Chapter_HPC_6_Make.pdf), predominantly with students in mind.
+
+My work is different from these other attempts in two ways.
+First, I more directly address researchers, as opposed to students or research assistants.
+I write with all researchers in mind, from PhD students to senior Faculty members, in a paper-like structure.
+I discuss both philosophical and operational aspects of workflow management in research, with a heavier weight on the former.
+Operational aspects are illustrated in this wiki by means of example, but the repository is an integral part of this material, and therefore I focus less on the "hands on" part.
+Second, I bring together single contributions into a coherent, complete framework.
+While the examples above each focus on a specific aspect, I provide a ready-to-use repository template that is fully documented and that makes use of all elements in the workflow I provide.
+
+
+### Wiki organization
+
+The sidebar on the right contains an ordered list of topics contained in this wiki.
+Its logical organization follows the conventional one in a research paper.
+Section 2 motivates the need for a standardized and disciplined workflow.
+Section 3 explains the folder structure I propose, which is clearly inspired by conventions found in software developers communities.
+Section 4 illustrates the use of GNU Make and provides operational examples.
+Section 5 shows git, discusses its features and proposes ways to effectively use it in a research context.
+Section 6 introduces the concept of semantic versioning though the use of git's tags, and explains one way researchers can use if effectively.
+Section 7 explains the use of online repository platforms such as GitHub.
+Finally, Section 8 briefly introduces some tools I use, as well as some references on how to set up
+While it refers to GitHub extensively, its contents are easily ported to other choices such as GitLab.
