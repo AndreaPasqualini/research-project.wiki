@@ -48,7 +48,9 @@ Finally, _Pages_ enable web rendering of information related to research project
 This repository, and this wiki, is not the first treatment of standardized research workflows.
 Other authors in Economics and Finance have already proposed or discussed some essential elements.
 For example, Micheal Stepner [has discussed](https://github.com/michaelstepner/healthinequality-code/tree/main/code) the use of conventions in file management, code writing and folder structures, as well as proposed a basic build system implemented in Stata.
-Perhaps closest to my work is Jesus Fernandez-Villaverde, who has written educational material about the use of [git](https://www.sas.upenn.edu/~jesusfv/Chapter_HPC_5_Git.pdf) and of [GNU Make](https://www.sas.upenn.edu/~jesusfv/Chapter_HPC_6_Make.pdf), predominantly with students in mind.
+Jesus Fernandez-Villaverde has written educational material about the use of [git](https://www.sas.upenn.edu/~jesusfv/Chapter_HPC_5_Git.pdf) and of [GNU Make](https://www.sas.upenn.edu/~jesusfv/Chapter_HPC_6_Make.pdf), predominantly with students in mind.
+Perhaps closest to my work are Gentzkow and Shapiro (2014), who provide a [Practitioner's Guide for empiricists](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf).
+They provide a set of rules for working with code and data, and explain the related supporting arguments by means of examples.
 
 My work is different from these other attempts in two ways.
 First, I more directly address researchers, as opposed to students or research assistants.
