@@ -1,5 +1,3 @@
-Welcome to the wiki for my research repository template!
-
 > :warning: This wiki is a work in progress! :warning:
 
 This repository contains the basic skeleton I use for my research projects.
