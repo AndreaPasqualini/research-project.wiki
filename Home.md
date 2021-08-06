@@ -77,8 +77,9 @@ Its logical organization follows the conventional one in a research paper.
 [Section 5](https://github.com/AndreaPasqualini/research-project/wiki/Git-versioning) shows git, discusses its features and proposes ways to effectively use it in a research context.
 [Section 6](https://github.com/AndreaPasqualini/research-project/wiki/Semantic-versioning) introduces the concept of semantic versioning though the use of git's tags, and explains one way researchers can use if effectively.
 [Section 7](https://github.com/AndreaPasqualini/research-project/wiki/Working-with-GitHub) explains the use of online repository platforms such as GitHub.
-Finally, [Section 8](https://github.com/AndreaPasqualini/research-project/wiki/Tools-and-setup) briefly introduces some tools I use, as well as some references on how to set up
+[Section 8](https://github.com/AndreaPasqualini/research-project/wiki/Tools-and-setup) briefly introduces some tools I use, as well as some references on how to set up
 While it refers to GitHub extensively, its contents are easily ported to other choices such as GitLab.
+Finally, [Section 9](https://github.com/AndreaPasqualini/research-project/wiki/Conclusion) summarizes and concludes.
 
 
 ## License

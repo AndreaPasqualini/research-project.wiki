@@ -11,3 +11,4 @@
 1. [Semantic versioning](https://github.com/AndreaPasqualini/research-project/wiki/Semantic-versioning)
 1. [Working with GitHub](https://github.com/AndreaPasqualini/research-project/wiki/Working-with-GitHub)
 1. [Tools and setup](https://github.com/AndreaPasqualini/research-project/wiki/Tools-and-setup)
+1. [Conclusion](https://github.com/AndreaPasqualini/research-project/wiki/Conclusion)
