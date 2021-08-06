@@ -61,8 +61,9 @@ Perhaps closest to my work are Gentzkow and Shapiro (2014), who provide a [Pract
 They provide a set of rules for working with code and data, and explain the related supporting arguments by means of examples.
 
 My work adds a repository template to existing contributions.
-I bring together single contributions into a coherent, complete framework.
-While the examples above either focus on a specific aspect, or only discuss "theoretical" insights, I provide a ready-to-use repository template that is fully documented and that makes use of all elements in the workflow I provide.
+Importantly, I also introduce the concept of semantic versioning, which is known in other fields and virtually unused in Economics.
+I bring together this and other existing contributions into a coherent, complete framework.
+I provide a ready-to-use repository template that is fully documented and that makes use of all elements in the workflow I provide.
 I additionally provide arguments and examples about the use of GitHub's Wikis, Issues and Pages to enhance documentation, collaboration and publicity.
 
 
