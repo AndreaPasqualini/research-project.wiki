@@ -20,20 +20,20 @@ The intention is to introduce fellow researchers in Economics and Finance to a s
 
 I propose a workflow for research that follows conventions followed by Open Source communities.
 The workflow is informed by four main elements.
-First, files are organized in a disciplined _folder structure,_ whereby the contents of certain folders are supposed to be modified by users, while other contents are populated and modified exclusively by the programs written.
+First, files are organized in a disciplined _folder structure,_ whereby the contents of certain folders are supposed to be modified by users, while other folders are populated and modified exclusively by the programs written.
 This enables an organized workspace where research authors (and their assitants) can easily find and track files.
 Second, the workflow employs an _automated build system,_ whereby one executable file allows to run all the necessary code to replicate a paper.
 The build system of choice is GNU Make, which works with any program that has a command-line interface (CLI).
 From downloading data to typesetting the paper in LaTeX, a build system.
 Third, changes to each file are versioned using a _Version Control System (VCS)._
-The I chose VCS is git.
+The VCS I chose is git.
 File versioning is useful because it describes changes and their motivation in convenient bite-sized chunks.
 Writing and reading messages associated to each change should provide context and explain why those changes were committed.
 Finally, the whole project follows _semantic versioning,_ whereby certain points in time are flagged with a version number.
 Differently from file versioning, semantic versioning applies to the entire project and allows for tracking significant changes, such as different versions of the paper and its underlying code and data.
 
 The workflow I propose may use an online platform.
-In this case this is obviously GitHub, although other options are available such as GitLab and BitBucket.
+This is obviously GitHub in the case of this work, although other options are available such as GitLab and BitBucket.
 Using such platforms unlocks auxiliary elements for the workflow.
 _Wikis_ (such as this one) allow for verbose documentation of a research project, which is useful in the development phase of research ideas.
 They may also contain specific instructions that cannot be written in code, such as the download procedure for proprietary data.
