@@ -52,13 +52,10 @@ Jesus Fernandez-Villaverde has written educational material about the use of [gi
 Perhaps closest to my work are Gentzkow and Shapiro (2014), who provide a [Practitioner's Guide for empiricists](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf).
 They provide a set of rules for working with code and data, and explain the related supporting arguments by means of examples.
 
-My work is different from these other attempts in two ways.
-First, I more directly address researchers, as opposed to students or research assistants.
-I write with all researchers in mind, from PhD students to senior Faculty members, in a paper-like structure.
-I discuss both philosophical and operational aspects of workflow management in research, with a heavier weight on the former.
-Operational aspects are illustrated in this wiki by means of example, but the repository is an integral part of this material, and therefore I focus less on the "hands on" part.
-Second, I bring together single contributions into a coherent, complete framework.
-While the examples above each focus on a specific aspect, I provide a ready-to-use repository template that is fully documented and that makes use of all elements in the workflow I provide.
+My work adds a repository template to existing contributions.
+I bring together single contributions into a coherent, complete framework.
+While the examples above either focus on a specific aspect, or only discuss "theoretical" insights, I provide a ready-to-use repository template that is fully documented and that makes use of all elements in the workflow I provide.
+I additionally provide arguments and examples about the use of GitHub's Wikis, Issues and Pages to enhance documentation, collaboration and publicity.
 
 
 ### Wiki organization
