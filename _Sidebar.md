@@ -1,0 +1,7 @@
+- [Home](./Home.md)
+- [Why?](./why.md)
+- [Git version control](./git_versioning.md)
+- [Semantic versioning](./semantic_versioning.md)
+- [Folder structure](./folder_structure.md)
+- [Make and makefiles](./makefiles.md)
+- [Working with GitHub](./working_with_github.md)
