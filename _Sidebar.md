@@ -1,5 +1,5 @@
 1. [Home / Introduction](https://github.com/AndreaPasqualini/research-project/wiki/)
-1. [Motivation](https://github.com/AndreaPasqualini/research-project/wiki/Why)
+1. [Motivation](https://github.com/AndreaPasqualini/research-project/wiki/Motivation)
 1. [Folder structure](https://github.com/AndreaPasqualini/research-project/wiki/Folder-structure)
 1. [Make and makefiles](https://github.com/AndreaPasqualini/research-project/wiki/Make-and-makefiles)
 1. [Git versioning](https://github.com/AndreaPasqualini/research-project/wiki/Git-versioning)
