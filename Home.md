@@ -63,13 +63,13 @@ While the examples above each focus on a specific aspect, I provide a ready-to-u
 
 The sidebar on the right contains an ordered list of topics contained in this wiki.
 Its logical organization follows the conventional one in a research paper.
-Section 2 motivates the need for a standardized and disciplined workflow.
-Section 3 explains the folder structure I propose, which is clearly inspired by conventions found in software developers communities.
-Section 4 illustrates the use of GNU Make and provides operational examples.
-Section 5 shows git, discusses its features and proposes ways to effectively use it in a research context.
-Section 6 introduces the concept of semantic versioning though the use of git's tags, and explains one way researchers can use if effectively.
-Section 7 explains the use of online repository platforms such as GitHub.
-Finally, Section 8 briefly introduces some tools I use, as well as some references on how to set up
+[Section 2](https://github.com/AndreaPasqualini/research-project/wiki/Why) motivates the need for a standardized and disciplined workflow.
+[Section 3](https://github.com/AndreaPasqualini/research-project/wiki/Folder-structure) explains the folder structure I propose, which is clearly inspired by conventions found in software developers communities.
+[Section 4](https://github.com/AndreaPasqualini/research-project/wiki/Make-and-makefiles) illustrates the use of GNU Make and provides operational examples.
+[Section 5](https://github.com/AndreaPasqualini/research-project/wiki/Git-versioning) shows git, discusses its features and proposes ways to effectively use it in a research context.
+[Section 6](https://github.com/AndreaPasqualini/research-project/wiki/Semantic-versioning) introduces the concept of semantic versioning though the use of git's tags, and explains one way researchers can use if effectively.
+[Section 7](https://github.com/AndreaPasqualini/research-project/wiki/Working-with-GitHub) explains the use of online repository platforms such as GitHub.
+Finally, [Section 8](https://github.com/AndreaPasqualini/research-project/wiki/Tools-and-setup) briefly introduces some tools I use, as well as some references on how to set up
 While it refers to GitHub extensively, its contents are easily ported to other choices such as GitLab.
 
 
