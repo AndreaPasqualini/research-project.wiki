@@ -26,6 +26,7 @@ In many instances, data is proprietary and cannot be shared by authors, with the
 In other cases, replication is difficult because the code is poorly documented, program dependencies are hardly explained, tables may be constructed manually instead of programmatically, or a mix of the above.
 On the other hand, these challenges to replication may hold back a paper and delay its publication even for several months.
 
+To tackle this and other issues, I propose a workflow for research that follows conventions followed by software development communities.
 The workflow is informed by four main elements.
 First, files are organized in a disciplined _folder structure,_ whereby the contents of certain folders are supposed to be modified by users, while other folders are populated and modified exclusively by the programs written.
 This enables an organized workspace where research authors (and their assitants) can easily find and track files.
