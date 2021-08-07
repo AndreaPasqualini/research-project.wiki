@@ -30,7 +30,7 @@ First, files are organized in a disciplined _folder structure,_ whereby the cont
 This enables an organized workspace where research authors (and their assitants) can easily find and track files.
 Second, the workflow employs an _automated build system,_ whereby one executable file allows to run all the necessary code to replicate a paper.
 The build system of choice is GNU Make, which works with any program that has a command-line interface (CLI).
-From downloading data to typesetting the paper in LaTeX, a build system.
+From downloading data to typesetting the paper in LaTeX, a build system helps ensure that a research project is fully replicable with minimal effort and no ambiguity on the order of steps required.
 Third, changes to each file are versioned using a _Version Control System (VCS)._
 The VCS I chose is git.
 File versioning is useful because it describes changes and their motivation in convenient bite-sized chunks.
