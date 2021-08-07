@@ -82,7 +82,7 @@ Finally, [Section 9](https://github.com/AndreaPasqualini/research-project/wiki/C
 
 ## License
 
-[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
+[![Creative Commons License](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg)](http://creativecommons.org/licenses/by/4.0/)
 
 The content in this wiki is licensed under the [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
 You can adapt or redistribute the text, even for commercial purposes, so long as you provide attribution.
